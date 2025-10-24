@@ -1,0 +1,22 @@
+# venv
+.venv/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Djngo 
+db.sqlite3
+media/
+staticfiles/
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
