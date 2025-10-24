@@ -28,22 +28,4 @@ python manage.py shell < docs/shell_script.py
 pytest -q
 ```
 
-
-**Makefile** :
-
-```bash
-cat > Makefile << 'EOF'
-run:
-\tpython manage.py runserver
-migrate:
-\tpython manage.py migrate
-makemigrations:
-\tpython manage.py makemigrations
-shell:
-\tpython manage.py shell
-seed:
-\tpython manage.py shell < docs/shell_script.py
-test:
-\tpytest -q
-EOF
-```
+⌨️ con ❤️ por [Abraham Lillo](https://github.com/toffycaluga)

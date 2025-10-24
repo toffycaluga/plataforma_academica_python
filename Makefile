@@ -1,12 +1,22 @@
+# === Atajos para comandos de Django ===
+
+# Levantar servidor de desarrollo
 run:
-\tpython manage.py runserver
+	python manage.py runserver
+
+# Crear y aplicar migraciones
 migrate:
-\tpython manage.py migrate
-makemigrations:
-\tpython manage.py makemigrations
+	python manage.py makemigrations
+	python manage.py migrate
+
+# Abrir shell interactiva de Django
 shell:
-\tpython manage.py shell
+	python manage.py shell
+
+# Poblar datos de prueba con el script en docs/
 seed:
-\tpython manage.py shell < docs/shell_script.py
+	python manage.py shell < docs/shell_script.py
+
+# Ejecutar tests con pytest
 test:
-\tpytest -q
+	pytest -q
